@@ -1,1 +1,1 @@
-To je moja Git vaja.
+Druga verzija - xxxxxxxxx
