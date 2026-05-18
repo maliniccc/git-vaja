@@ -1,0 +1,3 @@
+# Git vaja
+
+Luka Malinic
