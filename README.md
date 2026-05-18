@@ -1,3 +1,1 @@
-# Git vaja
-
-Luka Malinic
+To je moja Git vaja.
